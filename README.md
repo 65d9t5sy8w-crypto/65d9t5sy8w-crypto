@@ -1,16 +1,35 @@
-## Hi there 👋
+# MBM Systems Architecture
 
-<!--
-**65d9t5sy8w-crypto/65d9t5sy8w-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Replayable esports telemetry and environment-state analysis systems.
 
-Here are some ideas to get you started:
+## Focus Areas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Riot API integration
+- Identity persistence
+- Telemetry ingestion
+- Environment-state analysis
+- Deterministic classification
+- Resource-share analytics
+
+## Active Repositories
+
+- mbm-riot-prototype
+- mbm-core
+- telemetry-utils
+- resource-matrix-engine
+- mbm-docs
+
+## Core Principles
+
+- Truth-first telemetry
+- Replayable systems
+- Deterministic routing
+- No silent fallbacks
+- Environment-aware classification
+
+## Current Work
+
+- LoL Riot integration
+- Resource Matrix implementation
+- VAL telemetry architecture
+- Cross-esport identity persistence
